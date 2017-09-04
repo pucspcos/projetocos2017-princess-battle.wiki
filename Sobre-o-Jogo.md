@@ -9,6 +9,6 @@ O processo de criação do jogo começou com um estudo de diversos estilos de jo
 
 Para jogar o Princess Battle primeiramente deverá haver dois jogadores no mesmo local, esses usuários usaram o mesmo teclado. O primeiro jogador usa o ASDW para se locomover e E para atirar, já o segundo jogador utiliza as setas de direção para se locomover e Enter para atirar. Ganha aquele que acabar com toda a vida do seu adversário primeiro.
 
-# Como Copilar o Jogo
+# Como Compilar o Jogo
 
 # Novidades sobre o Projeto
